@@ -1,6 +1,6 @@
 This library is used to handle sending and parsing serial data. It serves as a link between [stele](https://github.com/scimusmn/stele) and exhibit-specific apps by sending and receiving JSON-like messages.
 
-If you need/choose to use this library in your app, make sure to run the `manager.setup()` function before any other setup function to ensure anything dependent on `SerialManager.h` is available.
+If you need/choose to use this library in your app, make sure to run the `serialController.setup()` function before any other setup function to ensure anything dependent on `SerialController.hpp` is available.
 
 To setup a new `SerialController`, you need to pass in two parameters:
 
@@ -49,6 +49,6 @@ serialController.sendMessage("some-message-type", 99);
 ```
 
 #### Serial Parsing
-In this example code, data sent and received by the Arduino is formatted in a [JSON](https://json.org/)-style format. To start communication with the Arduino, send a "{" character, without the quotes.
+In this example code, data sent and received by the Arduino is formatted in a JSON-like format. To start communication with the Arduino, send a "{" character, without the quotes.
 
 All messages sent to the Arduino from the computer will be echoed back to the computer as verification that the message was correctly received.
