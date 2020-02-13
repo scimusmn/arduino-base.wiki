@@ -1,4 +1,3 @@
-### SerialController.hpp
 This library is used to handle sending and parsing serial data. It serves as a link between [stele](https://github.com/scimusmn/stele) and exhibit-specific apps by sending and receiving JSON-like messages.
 
 If you need/choose to use this library in your app, make sure to run the `manager.setup()` function before any other setup function to ensure anything dependent on `SerialManager.h` is available.
