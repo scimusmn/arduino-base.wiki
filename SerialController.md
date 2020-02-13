@@ -1,5 +1,5 @@
 ### SerialController.hpp
-This library is used to handle sending outgoing serial data, via `SerialMessenger.h`, and parsing incoming serial data, via `SerialParser.h`. It serves as a link between [stele](https://github.com/scimusmn/stele) and exhibit-specific apps by sending and receiving [JSON](https://json.org/) messages from [stele](https://github.com/scimusmn/stele).
+This library is used to handle sending and parsing serial data. It serves as a link between [stele](https://github.com/scimusmn/stele) and exhibit-specific apps by sending and receiving JSON-like messages.
 
 If you need/choose to use this library in your app, make sure to run the `manager.setup()` function before any other setup function to ensure anything dependent on `SerialManager.h` is available.
 
@@ -37,7 +37,7 @@ void loop() {
 ```
 
 #### Serial Messaging
-To send a serial message from the Arduino to the computer/stele, you can use the `sendMessage` function like this:
+To send a serial message from the Arduino, you can use the `sendMessage` function like this:
 ```
 // Arduino sends
 serialController.sendMessage("some-message-type", 99);
